@@ -41,6 +41,13 @@ button{font:inherit;color:inherit;cursor:pointer}
 .fact span{color:var(--mute);font-size:14px}
 .rules{margin:0 0 28px;padding-left:20px;color:var(--mute)}
 .rules li{margin-bottom:4px}
+.author{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+.av{width:48px;height:48px;border-radius:50%;background:var(--bluebg);color:var(--blue);display:grid;place-items:center;font:700 17px "Space Grotesk",sans-serif;flex:none}
+.who{display:flex;flex-direction:column;margin-right:auto}
+.who b{font-weight:600}
+.who span{font-size:14px;color:var(--mute)}
+.btn.li{display:inline-flex;align-items:center;text-decoration:none;color:#0a66c2;border-color:#0a66c2}
+:root[data-theme=dark] .btn.li{color:#70b5f9;border-color:#70b5f9}
 .sheet{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
 .sheet h3{font-size:15px;margin-bottom:14px;font-weight:600}
 .grid60{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
@@ -133,6 +140,11 @@ footer{color:var(--mute);font-size:13px;padding-block:24px 40px;border-top:1px s
         <li>Flag anything you want to revisit; the answer sheet shows flags in amber.</li>
       </ul>
       <div class="nav"><button class="btn pri" id="startBtn">Start exam</button><button class="btn" id="resumeBtn" hidden>Resume saved attempt</button></div>
+      <div class="author">
+        <div class="av" aria-hidden="true">JX</div>
+        <div class="who"><b>Jesu Arockia Xavier</b><span>AWS Authorised Instructor (Champion)</span></div>
+        <a class="btn li" href="https://www.linkedin.com/in/ja-xavier/" target="_blank" rel="noopener">Follow on LinkedIn</a>
+      </div>
     </div>
     <div class="sheet" aria-hidden="true">
       <h3>Answer sheet</h3>
@@ -198,7 +210,7 @@ footer{color:var(--mute);font-size:13px;padding-block:24px 40px;border-top:1px s
     <div id="review"></div>
   </div>
 </div>
-<footer class="wrap">Practice material for study only. Not affiliated with or endorsed by Amazon Web Services. Questions are adapted from community practice sets.</footer>
+<footer class="wrap">Created by Jesu Arockia Xavier, AWS Authorised Instructor (Champion) · <a href="https://www.linkedin.com/in/ja-xavier/" target="_blank" rel="noopener" style="color:inherit">LinkedIn</a><br>Practice material for study only. Not affiliated with or endorsed by Amazon Web Services. Questions are adapted from community practice sets.</footer>
 <script>
 const QS=[
 {d:"G",q:"A company has a generative AI model that has limited training data. The model produces output that seems correct but is incorrect. Which option represents the model's problem?",o:["Interpretability","Nondeterminism","Hallucinations","Accuracy"],a:[2],e:"A hallucination is confident, plausible-sounding output that is factually wrong. Limited training data makes it more likely."},
